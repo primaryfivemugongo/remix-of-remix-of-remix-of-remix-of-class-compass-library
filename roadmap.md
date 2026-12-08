@@ -74,6 +74,7 @@
 - [x] Verify retry, cancel and request actions on desktop and phone (44 tests passed; stalled and unavailable movie flows verified in the browser)
 
 ## Live television
+- [x] Diagnose intermittent TV playback, bundle HLS on watch intent, add bounded reconnects, and verify KBS TV, Spark TV and FORT TV on phone/desktop (497 tests passed, 4 skipped; Alpha Digital's upstream feed remains intermittent; BBS lacks browser CORS and Galaxy denies access)
 - [x] Add verified public Ugandan TV channel catalog with regional and category filtering
 - [x] Build an on-demand HLS player with clear scheduled/off-air and playback recovery states
 - [x] Add FreshFlix navigation, static export metadata, and focused tests

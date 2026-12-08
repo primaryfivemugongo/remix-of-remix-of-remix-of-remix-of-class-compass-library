@@ -91,6 +91,11 @@
   .live-tv-watch-button { margin-top: .8rem; padding: .55rem .9rem; font-size: .75rem; }
   .live-tv-selected { align-items: flex-start; }
   .live-tv-selected > a { max-width: 6rem; text-align: right; }
+  .live-tv-error { padding: .75rem; }
+  .live-tv-error > svg { display: none; }
+  .live-tv-error h2 { margin: 0; font-size: 1rem; line-height: 1.25; }
+  .live-tv-error p { margin-top: .4rem; font-size: .7rem; line-height: 1.35; }
+  .live-tv-error .live-tv-watch-button { flex-shrink: 0; margin-top: .6rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .live-tv-status > span, .live-tv-selected p > span, .live-tv-nav-dot { animation: live-tv-pulse 1.8s ease-in-out infinite; }

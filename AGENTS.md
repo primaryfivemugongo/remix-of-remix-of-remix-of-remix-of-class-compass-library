@@ -52,6 +52,7 @@ use the editor.
 - Read homepage recommendations cache-only on movie and TV details; direct visits must not fetch homepage shelves just for recommendations.
 - Generate category slugs alongside the catalog summary; static category pages must stay synchronized with current catalog navigation.
 - Load FreshFlix live television only after watch intent, keep channel selection and filters in URL search, and prerender `/freshflix/live`; this saves mobile data and preserves direct channel links on static hosting.
+- Load bundled HLS through the live provider's dynamic library loader and bound stalled playback to one reconnect before recovery UI; this avoids CDN dependency and endless buffering without adding a streaming proxy.
 
 ## External GitHub Pages sync
 - Keep production-owned publishing tooling and workflows byte-for-byte during app sync, merging only the publishing commands into the incoming package manifest; this prevents source imports from breaking static deployment.
