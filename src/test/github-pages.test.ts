@@ -9,7 +9,7 @@ it('keeps the old homepage and class links in the static deployment', () => {
   expect(paths.length).toBeLessThanOrEqual(MAX_STATIC_PAGES);
 });
 
-it.each(['/freshflix/series', '/freshflix/search', '/freshflix/about', '/freshflix/disclaimer'])(
+it.each(['/freshflix/live', '/freshflix/series', '/freshflix/search', '/freshflix/about', '/freshflix/disclaimer'])(
   'includes the static FreshFlix entry page %s', (path) => {
     expect(githubPagesPaths()).toContain(path);
   },

@@ -28,7 +28,7 @@ export function LiveTvGuide({ search, onSearchChange }: { search: LiveTvSearch; 
   const update = (patch: LiveTvSearch) => onSearchChange({ ...search, ...patch });
   const selectChannel = (id: string) => {
     update({ channel: id });
-    document.getElementById('live-tv-player')?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+    document.getElementById('live-tv-player')?.scrollIntoView?.({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
   };
   const retry = () => { setFailed(false); setWatching(true); setAttempt(value => value + 1); };
 

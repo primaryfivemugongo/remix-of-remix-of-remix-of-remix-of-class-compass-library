@@ -12,6 +12,7 @@ import { validateFeedSearch } from "@/lib/freshflix/feed";
 import { featuredSlides, homeRows, releaseSearch } from "@/lib/freshflix/media-browsing";
 import { LandscapeRow } from "@/components/freshflix/LandscapeCard";
 import { VjFilterBar } from "@/components/freshflix/HomeInfiniteGrid";
+import { LiveTvShelf } from "@/components/freshflix/LiveTvCard";
 
 export const Route = createFileRoute("/freshflix/")({
   staticData: { sitemap: true },
@@ -66,6 +67,7 @@ function Home() {
       <FeaturedCarousel heroes={heroes} />
       {lugandaRow && <LandscapeRow title={lugandaRow.title} items={lugandaRow.items} priority />}
       <VjFilterBar vjs={data.vjs} />
+      <LiveTvShelf />
       <ProgressiveShelves initialRows={first.rows} heroes={heroes} />
     </div>
   );

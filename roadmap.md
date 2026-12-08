@@ -74,7 +74,7 @@
 - [x] Verify retry, cancel and request actions on desktop and phone (44 tests passed; stalled and unavailable movie flows verified in the browser)
 
 ## Live television
-- [ ] Add verified public Ugandan TV channel catalog with regional and category filtering
-- [ ] Build an on-demand HLS player with clear scheduled/off-air and playback recovery states
-- [ ] Add FreshFlix navigation, static export metadata, and focused tests
-- [ ] Verify real channel playback and the complete phone/desktop browsing flow
+- [x] Add verified public Ugandan TV channel catalog with regional and category filtering
+- [x] Build an on-demand HLS player with clear scheduled/off-air and playback recovery states
+- [x] Add FreshFlix navigation, static export metadata, and focused tests
+- [x] Verify real channel playback and the complete phone/desktop browsing flow (TV West and Wan Luo TV played successfully; retry recovered after a simulated outage)

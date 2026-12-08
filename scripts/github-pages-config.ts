@@ -7,7 +7,7 @@ export const MAX_STATIC_PAGES = 2000;
 export function githubPagesPaths() {
   const paths = [...new Set(['/', '/about', '/cookies', '/disclaimer', '/privacy', '/terms', '/search', '/sitemap.xml',
     // Static entertainment entry pages; individual title links still use the 404.html app shell.
-    '/freshflix', '/freshflix/series', '/freshflix/search', '/freshflix/about', '/freshflix/disclaimer',
+    '/freshflix', '/freshflix/live', '/freshflix/series', '/freshflix/search', '/freshflix/about', '/freshflix/disclaimer',
     '/freshflix/privacy', '/freshflix/terms', '/freshflix/dmca',
     ...categorySlugs.map(slug => `/freshflix/category/${slug}`),
     ...Object.keys(resources).map(path => `/${path}`),

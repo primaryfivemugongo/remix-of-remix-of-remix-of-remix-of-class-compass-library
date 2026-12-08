@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { RadioTower } from "lucide-react";
 import { ThemeToggle } from "./ThemeToggle";
 import { NavigationDrawer } from "./NavigationDrawer";
 import { Wordmark } from "./Wordmark";
@@ -12,6 +13,9 @@ export function Navbar() {
           <NavigationDrawer />
           <Link to="/freshflix" aria-label="FRESHFLIX home" className="flex min-w-0 items-center"><Wordmark /></Link>
         </div>
+        <Link to="/freshflix/live" preload={false} className="live-tv-nav-link hidden lg:inline-flex" activeProps={{ "aria-current": "page" }}>
+          <RadioTower aria-hidden="true" />Live TV<span className="live-tv-nav-dot" aria-hidden="true" />
+        </Link>
         <QuickSearch />
         <ThemeToggle />
       </nav>

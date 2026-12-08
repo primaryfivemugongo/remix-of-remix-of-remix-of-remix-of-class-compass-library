@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { ChevronRight, Download, Film, Home, Menu, Search, Tv } from "lucide-react";
+import { ChevronRight, Download, Film, Home, Menu, RadioTower, Search, Tv } from "lucide-react";
 import { Button } from "@/components/freshflix/ui/button";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/freshflix/ui/sheet";
 import { getNavigationCategories } from "@/lib/freshflix/navigation";
@@ -60,6 +60,7 @@ export function NavigationDrawer() {
           <Link to="/freshflix" onClick={close} className={linkClass} activeOptions={{ exact: true }} activeProps={activeProps}><Home className="h-4 w-4 text-muted-foreground" />Home</Link>
           <Link to="/freshflix/search" search={{ q: "" }} onClick={close} className={linkClass} activeProps={activeProps}><Search className="h-4 w-4 text-muted-foreground" />Search</Link>
           <Link to="/freshflix/series" onClick={close} className={linkClass} activeProps={activeProps}><Tv className="h-4 w-4 text-muted-foreground" />Luganda Series</Link>
+          <Link to="/freshflix/live" preload={false} onClick={close} className={linkClass} activeProps={activeProps}><RadioTower className="h-4 w-4 text-muted-foreground" /><span className="flex-1">Live TV</span><span className="live-tv-nav-dot" aria-hidden="true" /></Link>
           <InstallAppButton app="freshflix" className={`${linkClass} w-full text-left`} onOpen={close}><Download className="h-4 w-4 text-muted-foreground" />Install App</InstallAppButton>
           <div className="mt-4 border-t border-border pt-5">
             <h2 className="px-3 font-display text-xl">Categories</h2>

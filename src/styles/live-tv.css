@@ -1,4 +1,8 @@
 /* FreshFlix live television: wide broadcaster cards and an intent-loaded live player. */
+.live-tv-nav-link { align-items: center; gap: .4rem; min-height: 2.75rem; padding-inline: .65rem; border-radius: 999px; color: var(--muted-foreground); font-size: .8rem; font-weight: 700; white-space: nowrap; }
+.live-tv-nav-link:hover, .live-tv-nav-link[aria-current='page'] { background: var(--secondary); color: var(--foreground); }
+.live-tv-nav-link > svg { width: 1rem; height: 1rem; color: var(--primary); }
+.live-tv-nav-dot { width: .45rem; height: .45rem; flex: none; border-radius: 50%; background: var(--freshflix-brand); box-shadow: 0 0 0 .2rem color-mix(in oklab, var(--freshflix-brand) 14%, transparent); }
 .live-tv-shelf { margin-top: 2rem; }
 .live-tv-shelf-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; padding-inline: 1rem; }
 .live-tv-shelf-heading p, .live-tv-heading p, .live-tv-directory-heading p { display: flex; align-items: center; gap: .45rem; margin: 0 0 .25rem; color: var(--primary); font-size: .7rem; font-weight: 700; text-transform: uppercase; }
@@ -89,7 +93,7 @@
   .live-tv-selected > a { max-width: 6rem; text-align: right; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .live-tv-status > span, .live-tv-selected p > span { animation: live-tv-pulse 1.8s ease-in-out infinite; }
+  .live-tv-status > span, .live-tv-selected p > span, .live-tv-nav-dot { animation: live-tv-pulse 1.8s ease-in-out infinite; }
   .live-tv-card { transition: transform .2s ease; }
   .live-tv-card:hover { transform: translateY(-2px); }
 }
